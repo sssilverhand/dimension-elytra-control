@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+out/
+run/
+runs/
+
+# Java
+*.class
+hs_err_pid*
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# Visual Studio Code
+.vscode/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Minecraft runtime
+logs/
+crash-reports/
+*.log
+
+# Temporary files
+*.tmp
