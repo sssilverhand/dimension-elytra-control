@@ -6,6 +6,13 @@
 
 [English version](README.md)
 
+## Скачать
+
+- [Modrinth](https://modrinth.com/mod/dimension-elytra-control)
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dimension-and-elytra-control)
+
+GitHub Releases содержат только архивы исходного кода. Готовые JAR-файлы распространяются через Modrinth и CurseForge.
+
 По умолчанию все ограничения отключены. Сразу после установки мод ничего не
 блокирует: администратор должен явно включить нужные игровые правила.
 

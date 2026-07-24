@@ -6,6 +6,13 @@ with persistent game rules.
 
 [Русская версия](README_RU.md)
 
+## Downloads
+
+- [Modrinth](https://modrinth.com/mod/dimension-elytra-control)
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dimension-and-elytra-control)
+
+GitHub Releases contain source-code archives only. Compiled JAR files are distributed through Modrinth and CurseForge.
+
 All restrictions are disabled by default. Installing the mod does not block
 anything until an administrator explicitly enables a game rule.
 
